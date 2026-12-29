@@ -2,6 +2,8 @@
 
 A plain HTML and JavaScript template that shows what you can build with [Skapi](https://www.skapi.com), one page per feature. There is no framework and no build step: each page loads `skapi-js` from a CDN, describes what it demonstrates, and runs the real thing against your own project. Open a page, try it, then view its source to see how it is done.
 
+The pages have no UI design on purpose. They are plain HTML, so the code in the files shows only how the backend is implemented, with nothing else in the way.
+
 The same pages are described, with screenshots, under [Full Examples](https://docs.skapi.com/full-example/intro.html) in the Skapi documentation.
 
 ## Pages
@@ -47,7 +49,7 @@ When you copy this template into your own project, replace the `"<Project ID>"` 
 
 - `service.js` creates the `skapi` object every page uses. It reads the project ID, keeps the login gate (`LOGIN_REQUIRED` lists the pages that need a user), adds the project ID to links and forms (`pageUrl()`), and exposes `userReady`, a promise that resolves to the logged-in user's profile, or `null`.
 - `main.css` is one small stylesheet shared by every page. It is plain on purpose: one column, the system font, thin borders and no colours other than links, so the pages read like a document and do not get in the way of your own design.
-- The `skapi-js` library comes from `https://cdn.jsdelivr.net/npm/skapi-js@2.8.1/dist/skapi.js`.
+- The `skapi-js` library comes from `https://cdn.jsdelivr.net/npm/skapi-js@2.9.9/dist/skapi.js`.
 
 ## Adding a page
 
